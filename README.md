@@ -10,6 +10,7 @@
 *   **[CleanSurvival](https://github.com/phoenix0401/CleanSurvival)** – Automated data preprocessing for time-to-event models using Reinforcement Learning. (Co-authored Publication).
 *   **[Neural Networks Implementation](https://github.com/phoenix0401/nnti-project)** – Course project focused on deep learning architectures and biological data applications.
 *   **[Python Course Project](https://github.com/phoenix0401/Streamlit-app-for-visualising-afm-data)** – Streamlit app for Atomic force microscopy (AFM) data visualisation.
+*   **[OOD Detection in Medical Imaging](https://github.com/phoenix0401/OOD-Detection-HLCV-Project)** - Course project to improve OOD Detection for medical images.
 
 ### Technical Skills
 
