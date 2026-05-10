@@ -1,16 +1,32 @@
-## Hi there 👋
+# Kathan Pandya
 
-<!--
-**phoenix0401/phoenix0401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bioinformatics M.Sc. Student | Saarland University**  
+*Specializing in scRNA-seq analysis, deep learning, and computational drug discovery.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+*   **[CleanSurvival](https://github.com/phoenix0401/CleanSurvival)** – Automated data preprocessing for time-to-event models using Reinforcement Learning. (Co-authored Publication).
+*   **[Neural Networks Implementation](https://github.com/phoenix0401/nnti-project)** – Course project focused on deep learning architectures and biological data applications.
+*   **[Python Course Project](https://github.com/phoenix0401/Streamlit-app-for-visualising-afm-data)** – Streamlit app for Atomic force microscopy (AFM) data visualisation.
+
+### Technical Skills
+
+| Category | Proficiency |
+| :--- | :--- |
+| **Languages** | Python, R, Bash, Linux (HPC) |
+| **Bioinformatics** | Scanpy, Seurat, scRNA-seq, Spatial Transcriptomics |
+| **Data Science** | PyTorch, Reinforcement Learning, Molecular Dynamics (Rosetta/AlphaFold) |
+
+### Publications & Experience
+
+*   **Publications:** Co-author of 3 papers covering multi-agent reasoning, survival analysis, and TBI comorbidities.
+*   **Current Roles:** Student Assistant at **CTH Mainz** (scRNA-seq pipelines) and **DFKI** (Bioinformatics in Data Science).
+*   **Background:** B.Sc. in Biological Sciences with a thesis on Alzheimer’s Disease modeling.
+
+---
+
+### Contact & Links
+
+*   **LinkedIn:** [linkedin.com/in/kathan-pandya](https://www.linkedin.com/in/kathan-pandya-4699671a0/)
